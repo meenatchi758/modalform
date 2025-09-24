@@ -1,0 +1,42 @@
+/* Import Poppins font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background:white;
+}
+
+/* Submitted data container */
+#submittedData {
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 12px;
+
+
+  text-align: left;
+}
+
+/* Title inside submitted data */
+#submittedData h4 {
+  margin-bottom: 15px;
+  color: #0d6efd;
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+
+/* Paragraphs */
+#submittedData p {
+  margin: 6px 0;
+  font-size: 1.1rem;
+}
+
+/* Button hover */
+.btn-primary:hover {
+  background-color: #0b5ed7;
+  transition: 0.3s;
+}
+
+.btn-success:hover {
+  background-color: #198754;
+  transition: 0.3s;
+}
